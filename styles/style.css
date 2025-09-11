@@ -1,0 +1,299 @@
+/**************/
+/* CSS REMEDY */
+/**************/
+*,
+*::after,
+*::before {
+	box-sizing: border-box;
+}
+
+/*********************/
+/* CUSTOM PROPERTIES */
+/*********************/
+:root {
+	--color-text: #111;
+	--color-background: #eee;
+	--wit: #fff;
+}
+
+/****************/
+/* JOUW STYLING */
+/****************/
+
+body {
+	margin: 0;
+	padding-bottom: 30em;
+	font-family: 'Montserrat', sans-serif;
+	color: #111;
+	background-color: #ffffff;
+}
+
+.bovenbalk {
+	background-color: rgb(74, 113, 65);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 0.5em 1em;
+}
+
+.logo-rij {
+	display: flex;
+	justify-content: space-between;
+	width: 105%;
+	margin-bottom: 0.5em;
+}
+
+.logo,
+.icon {
+	height: 2.45em;
+}
+
+.zoek-balk {
+	display: flex;
+	align-items: center;
+	width: 100%;
+	background-color: rgb(243, 243, 243);
+	border-radius: 0.8em;
+	padding: 0.6em 0.5em;
+}
+
+.zoek-balk input {
+	flex: 1;
+	border: none;
+	outline: none;
+	background: transparent;
+	font-size: 1em;
+	color: #111;
+}
+
+.zoek-balk input::placeholder {
+	color: #b0b0b0;
+}
+
+.zoek-icoon {
+	height: 1em;
+}
+
+.open-balk {
+	background-color: #fff;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0.1em;
+	height: 2.7em;
+	font-size: 0.8em;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.vink-icoon {
+	height: 1.4em;
+	margin-right: 0.3em;
+}
+
+.knoppen {
+	display: flex;
+	justify-content: center;
+	gap: 1.1em;
+	margin-top: 1em;
+	overflow-x: auto;
+}
+
+.knop {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	background-color: #77a77b;
+	color: #fff;
+	text-decoration: none;
+	padding: 4px 10px;
+	border-radius: 2em;
+	font-size: 0.8em;
+	height: 4em;
+}
+
+.knop img {
+	width: 1.8em;
+	height: 1.8em;
+}
+
+.knop:hover {
+	background-color: #5e8d62;
+}
+
+.knop:first-child {
+	margin-left: 39em;
+}
+
+.knop:last-child {
+	margin-right: 0.8em;
+}
+
+.sectie1 {
+	position: relative;
+	margin-top: 1.3em;
+}
+
+.afbeelding1 {
+	width: 100%;
+}
+
+.afbeelding1-content {
+	position: absolute;
+	top: 20%;
+	left: 20%;
+	text-align: center;
+	color: #fff;
+}
+
+.afbeelding1-content h1 {
+	font-size: 1.5em;
+	margin-bottom: 0.5em;
+	font-family: 'Bitter', serif;
+	font-weight: 700;
+	text-shadow: 0 0 0.25em rgba(0, 0, 0, 0.7);
+}
+
+.afbeelding1-knop {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5em;
+	background-color: rgb(10, 18, 37);
+	color: #fff;
+	padding: 0.2em 1.4em;
+	font-size: 0.9em;
+	font-weight: 600;
+	text-decoration: none;
+	border-radius: 1em;
+	margin-top: 2em;
+}
+
+.afbeelding1-knop img {
+	width: 0.4em;
+}
+
+.info-knoppen {
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+	margin: 1em;
+}
+
+.info-knop {
+	background-color: #fff;
+	padding: 1.1em 1.2em;
+	border-radius: 0.8em;
+	text-decoration: none;
+	font-size: 1.05em;
+	color: #111;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.info-knop p {
+	margin: 0;
+	font-family: 'Bitter', serif;
+	font-weight: 700;
+}
+
+.populaire-categorieen {
+	margin: 3.5em 1em;
+}
+
+.populaire-categorieen h2 {
+	font-family: 'Bitter', serif;
+	display: flex;
+	justify-content: center;
+	font-size: 1.2em;
+	margin-bottom: 2em;
+}
+
+.categorieen-rij {
+	display: flex;
+	gap: 1em;
+	overflow-x: auto;
+}
+
+.categorie-kaart {
+	width: 15em;
+	flex-shrink: 0;
+	border-radius: 1em;
+	overflow: hidden;
+	position: relative;
+}
+
+.categorie-kaart img {
+	width: 100%;
+	height: 14em;
+}
+
+.categorie-kaart p {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	margin: 0;
+	background: #77a77b;
+	color: #fff;
+	font-family: 'Bitter', serif;
+	text-align: center;
+	padding: 0.7em;
+	font-size: 0.9em;
+}
+
+.meer-kaart {
+	background: #77a77b;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-decoration: none;
+}
+
+.meer-kaart p {
+	top: 7em;
+}
+
+.producten {
+	position: relative;
+}
+
+.producten h2 {
+	font-family: 'Bitter', serif;
+	text-align: center;
+	font-size: 1.2em;
+	margin-bottom: 1.5em;
+}
+
+.product-rij {
+	display: flex;
+	gap: 1em;
+	overflow-x: auto;
+	padding: 1em;
+	position: relative;
+	z-index: 1;
+}
+
+.product-kaart {
+	flex-basis: 13.5em;
+	flex-shrink: 0;
+	height: 25em;
+	background: #fff;
+	border-radius: 1em;
+	box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.producten::before {
+	content: "";
+	position: absolute;
+	top: 8em;
+	width: 100%;
+	height: 17em;
+	background-color: #f0f0f0;
+}
+
+/* Bronnen /*
+https://chatgpt.com/
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+https://developer.mozilla.org/en-US/docs/Web/CSS/position
+https://developer.mozilla.org/en-US/docs/Web/CSS/::before
+https://developer.mozilla.org/en-US/docs/Web/CSS/overflow-x
+https://www.w3schools.com/tags/att_input_placeholder.asp 
